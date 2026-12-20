@@ -16,9 +16,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#1B4332">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config={theme:{extend:{colors:{forest:'#1B4332',emerald:'#2D6A4F',snow:'#F8FAFC',ink:'#1E293B'},fontFamily:{display:['"Bricolage Grotesque"','sans-serif'],body:['"Source Sans 3"','sans-serif']}}}};</script>
+<script>tailwind.config={theme:{extend:{colors:{forest:'#1B4332',emerald:'#2D6A4F',sage:'#D8F3DC',snow:'#F8FAFC',ink:'#0F172A'},fontFamily:{display:['"Bricolage Grotesque"','sans-serif'],body:['"Source Sans 3"','sans-serif']}}}};
+</script>
+<style>html{scroll-behavior:smooth;scroll-padding-top:5.5rem}.hero-bg{background:radial-gradient(circle at 85% 20%,rgba(45,106,79,.45),transparent 45%),linear-gradient(135deg,#133124 0%,#1B4332 55%,#214e3a 100%)}</style>
+<script></script>
 <script type="application/ld+json">
 [
  {
@@ -74,8 +79,8 @@
    {
     "@type": "ListItem",
     "position": 2,
-    "name": "Réalisations",
-    "item": "https://willowy-liger-823be6.netlify.app/#realisations"
+    "name": "Rénovation complète",
+    "item": "https://willowy-liger-823be6.netlify.app/renovation-montargis.html"
    },
    {
     "@type": "ListItem",
@@ -88,18 +93,42 @@
 ]
 </script>
 </head>
-<body class="bg-snow font-body text-lg leading-relaxed text-ink antialiased">
-<header class="bg-forest text-white">
-  <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-    <a href="/" class="font-display text-2xl font-extrabold">RENOV'IT</a>
-    <div class="flex items-center gap-3">
-      <a href="tel:+33780513392" class="hidden font-semibold hover:underline sm:inline">07 80 51 33 92</a>
-      <a href="/#devis" class="rounded bg-emerald px-4 py-2 text-base font-semibold text-white hover:bg-[#245a43]">Devis gratuit</a>
+<body class="bg-snow pb-16 font-body text-lg leading-relaxed text-ink antialiased sm:pb-0">
+<header class="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-forest/95 text-white shadow-md backdrop-blur">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-2.5" aria-label="Navigation principale">
+    <a href="/" class="flex items-center gap-3">
+      <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white p-0.5 shadow-sm">
+        <img src="/images/logo-embleme.webp" alt="Logo RENOV'IT" width="44" height="44" class="h-full w-full object-contain">
+      </span>
+      <span class="leading-tight">
+        <span class="block font-display text-xl font-extrabold tracking-tight sm:text-2xl">RENOV'IT</span>
+        <span class="hidden text-xs font-semibold tracking-wider text-sage/90 uppercase sm:block">Rénovation • Plaquiste • Carrelage</span>
+      </span>
+    </a>
+    <ul class="hidden items-center gap-6 text-sm font-semibold lg:flex">
+      <li><a class="text-white/90 hover:text-sage transition" href="/">Accueil</a></li>
+      <li><a class="text-white/90 hover:text-sage transition" href="/carrelage-montargis.html">Carrelage</a></li>
+      <li><a class="text-white/90 hover:text-sage transition" href="/plaquiste-montargis.html">Plaquiste</a></li>
+      <li><a class="text-sage underline underline-offset-4 transition" href="/renovation-montargis.html">Rénovation</a></li>
+    </ul>
+    <div class="flex items-center gap-2.5">
+      <a href="tel:+33780513392" class="hidden text-sm font-semibold text-sage transition hover:text-white sm:inline">07 80 51 33 92</a>
+      <a href="/renovation-montargis.html#devis-renovation" class="rounded-lg bg-emerald px-4 py-2 text-sm font-bold text-white shadow-sm transition hover:bg-[#245a43]">Devis gratuit</a>
+      <button id="menu-btn" class="rounded-lg border border-white/30 px-3 py-1.5 text-sm font-semibold lg:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">Menu</button>
     </div>
+  </nav>
+  <div id="mobile-menu" class="hidden border-t border-white/15 bg-forest lg:hidden">
+    <ul class="mx-auto max-w-6xl space-y-1 px-4 py-3 text-base">
+      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="/">Accueil</a></li>
+      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="/carrelage-montargis.html">Carreleur à Montargis</a></li>
+      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="/plaquiste-montargis.html">Plaquiste &amp; Isolation à Montargis</a></li>
+      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="/renovation-montargis.html">Rénovation complète à Montargis</a></li>
+      <li><a class="block rounded px-2 py-2 font-semibold text-sage hover:bg-white/10" href="tel:+33780513392">Appeler le 07 80 51 33 92</a></li>
+    </ul>
   </div>
 </header>
-<main class="mx-auto max-w-6xl px-4 py-10">
-  <nav aria-label="Fil d'Ariane" class="text-sm text-slate-600"><a class="underline" href="/">Accueil</a> › <a class="underline" href="/#realisations">Réalisations</a> › Rénovation complète à Fontainebleau</nav>
+<main class="mx-auto max-w-6xl px-4 pt-24 pb-12 sm:pt-28">
+  <nav aria-label="Fil d'Ariane" class="text-sm text-slate-600"><a class="underline hover:text-forest" href="/">Accueil</a> › <a class="underline hover:text-forest" href="/renovation-montargis.html">Rénovation complète</a> › Appartement à Fontainebleau</nav>
   <h1 class="mt-4 max-w-3xl font-display text-4xl font-extrabold leading-tight text-forest">Rénovation complète d'un appartement à Fontainebleau</h1>
   <p class="mt-4 max-w-3xl text-xl">Cet appartement ancien de Fontainebleau a été rénové de fond en comble par RENOV'IT, de la démolition aux finitions. Voici les grandes étapes du chantier, en photos.</p>
 
@@ -119,12 +148,12 @@
     <h2 class="font-display text-2xl font-extrabold text-forest">L'état de départ</h2>
     <p class="mt-2 max-w-3xl">Un appartement ancien aux pièces cloisonnées, avec une kitchenette d'origine, des sols fatigués et des volumes à repenser.</p>
     <div class="mt-6 grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/cuisine-avant-travaux.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/cuisine-avant-travaux-480.webp" srcset="/images/fontainebleau/cuisine-avant-travaux-480.webp 360w, /images/fontainebleau/cuisine-avant-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Cuisine avant travaux avec kitchenette d&#x27;origine et carrelage ancien" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/cuisine-avant-travaux.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/cuisine-avant-travaux.webp"><img src="/images/fontainebleau/cuisine-avant-travaux-480.webp" srcset="/images/fontainebleau/cuisine-avant-travaux-480.webp 360w, /images/fontainebleau/cuisine-avant-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Cuisine avant travaux avec kitchenette d&#x27;origine et carrelage ancien" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Cuisine avant travaux</strong><span class="text-base text-slate-600">Kitchenette d&#x27;origine, carrelage de sol ancien et murs à reprendre : l&#x27;état de départ de l&#x27;appartement.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/piece-avant-travaux.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/piece-avant-travaux-480.webp" srcset="/images/fontainebleau/piece-avant-travaux-480.webp 480w, /images/fontainebleau/piece-avant-travaux.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Pièce avant travaux avec placards anciens et sol stratifié" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/piece-avant-travaux.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/piece-avant-travaux.webp"><img src="/images/fontainebleau/piece-avant-travaux-480.webp" srcset="/images/fontainebleau/piece-avant-travaux-480.webp 480w, /images/fontainebleau/piece-avant-travaux.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Pièce avant travaux avec placards anciens et sol stratifié" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Pièce cloisonnée avant travaux</strong><span class="text-base text-slate-600">Pièce avec placards anciens et sol stratifié. Les cloisons vont être ouvertes pour redistribuer l&#x27;espace.</span></figcaption>
       </figure>
     </div>
@@ -133,20 +162,20 @@
     <h2 class="font-display text-2xl font-extrabold text-forest">Démolition et ouvertures</h2>
     <p class="mt-2 max-w-3xl">Première étape : retirer ce qui ne sert plus, ouvrir les cloisons et remettre les supports à nu.</p>
     <div class="mt-6 grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/depose-cheminee-briques.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/depose-cheminee-briques-480.webp" srcset="/images/fontainebleau/depose-cheminee-briques-480.webp 480w, /images/fontainebleau/depose-cheminee-briques.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Dépose d&#x27;une cheminée en briques dans une pièce de l&#x27;appartement" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/depose-cheminee-briques.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/depose-cheminee-briques.webp"><img src="/images/fontainebleau/depose-cheminee-briques-480.webp" srcset="/images/fontainebleau/depose-cheminee-briques-480.webp 480w, /images/fontainebleau/depose-cheminee-briques.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Dépose d&#x27;une cheminée en briques dans une pièce de l&#x27;appartement" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Dépose de la cheminée en briques</strong><span class="text-base text-slate-600">Démontage de la souche de cheminée en briques et évacuation des gravats pour repartir sur une base saine.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/mur-mis-a-nu.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/mur-mis-a-nu-480.webp" srcset="/images/fontainebleau/mur-mis-a-nu-480.webp 384w, /images/fontainebleau/mur-mis-a-nu.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Mur mis à nu après décapage des anciens enduits" width="750" height="937" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/mur-mis-a-nu.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/mur-mis-a-nu.webp"><img src="/images/fontainebleau/mur-mis-a-nu-480.webp" srcset="/images/fontainebleau/mur-mis-a-nu-480.webp 384w, /images/fontainebleau/mur-mis-a-nu.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Mur mis à nu après décapage des anciens enduits" width="750" height="937" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Mur mis à nu</strong><span class="text-base text-slate-600">Anciens enduits retirés jusqu&#x27;au support, pour reprendre proprement les fonds avant la suite du chantier.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/ouverture-dans-une-cloison.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/ouverture-dans-une-cloison-480.webp" srcset="/images/fontainebleau/ouverture-dans-une-cloison-480.webp 360w, /images/fontainebleau/ouverture-dans-une-cloison.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Ouverture créée dans une cloison pour relier deux pièces" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/ouverture-dans-une-cloison.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/ouverture-dans-une-cloison.webp"><img src="/images/fontainebleau/ouverture-dans-une-cloison-480.webp" srcset="/images/fontainebleau/ouverture-dans-une-cloison-480.webp 360w, /images/fontainebleau/ouverture-dans-une-cloison.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Ouverture créée dans une cloison pour relier deux pièces" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Ouverture dans une cloison</strong><span class="text-base text-slate-600">Percement d&#x27;une cloison pour relier deux pièces et faire circuler la lumière.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/depose-plafonds-et-cloisons.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/depose-plafonds-et-cloisons-480.webp" srcset="/images/fontainebleau/depose-plafonds-et-cloisons-480.webp 480w, /images/fontainebleau/depose-plafonds-et-cloisons.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Dépose des anciens plafonds et cloisons dans l&#x27;appartement" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/depose-plafonds-et-cloisons.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/depose-plafonds-et-cloisons.webp"><img src="/images/fontainebleau/depose-plafonds-et-cloisons-480.webp" srcset="/images/fontainebleau/depose-plafonds-et-cloisons-480.webp 480w, /images/fontainebleau/depose-plafonds-et-cloisons.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Dépose des anciens plafonds et cloisons dans l&#x27;appartement" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Dépose des anciens plafonds et cloisons</strong><span class="text-base text-slate-600">Plafonds et doublages anciens déposés : le logement est mis à nu avant sa reconstruction.</span></figcaption>
       </figure>
     </div>
@@ -155,12 +184,12 @@
     <h2 class="font-display text-2xl font-extrabold text-forest">Cloisons, isolation et réseaux</h2>
     <p class="mt-2 max-w-3xl">On reconstruit : ossature métallique, isolation en laine minérale, plaques de plâtre, et passage des réseaux avant de fermer les murs.</p>
     <div class="mt-6 grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/cloisons-isolation-reseaux.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/cloisons-isolation-reseaux-480.webp" srcset="/images/fontainebleau/cloisons-isolation-reseaux-480.webp 480w, /images/fontainebleau/cloisons-isolation-reseaux.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Cloisons en plaques de plâtre avec isolation en laine minérale et réseaux en attente" width="1000" height="929" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/cloisons-isolation-reseaux.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/cloisons-isolation-reseaux.webp"><img src="/images/fontainebleau/cloisons-isolation-reseaux-480.webp" srcset="/images/fontainebleau/cloisons-isolation-reseaux-480.webp 480w, /images/fontainebleau/cloisons-isolation-reseaux.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Cloisons en plaques de plâtre avec isolation en laine minérale et réseaux en attente" width="1000" height="929" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Cloisons, isolation et réseaux</strong><span class="text-base text-slate-600">Ossature métallique, laine minérale pour l&#x27;isolation thermique et acoustique, plaques de plâtre, et réseaux électriques et de plomberie laissés en attente avant fermeture.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/salle-d-eau-plaques-hydrofuges.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/salle-d-eau-plaques-hydrofuges-480.webp" srcset="/images/fontainebleau/salle-d-eau-plaques-hydrofuges-480.webp 360w, /images/fontainebleau/salle-d-eau-plaques-hydrofuges.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Salle d&#x27;eau en plaques de plâtre hydrofuges avec arrivées d&#x27;eau en attente" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/salle-d-eau-plaques-hydrofuges.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/salle-d-eau-plaques-hydrofuges.webp"><img src="/images/fontainebleau/salle-d-eau-plaques-hydrofuges-480.webp" srcset="/images/fontainebleau/salle-d-eau-plaques-hydrofuges-480.webp 360w, /images/fontainebleau/salle-d-eau-plaques-hydrofuges.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Salle d&#x27;eau en plaques de plâtre hydrofuges avec arrivées d&#x27;eau en attente" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Salle d&#x27;eau en plaques hydrofuges</strong><span class="text-base text-slate-600">Plaques de plâtre hydrofuges (vertes) pour la future salle d&#x27;eau, avec arrivées d&#x27;eau et évacuations en attente.</span></figcaption>
       </figure>
     </div>
@@ -169,16 +198,16 @@
     <h2 class="font-display text-2xl font-extrabold text-forest">Finitions : boiseries, arches et peinture</h2>
     <p class="mt-2 max-w-3xl">Les détails font le caractère du logement : soubassements moulurés, corniches, arches cintrées, enduits et peinture.</p>
     <div class="mt-6 grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/boiseries-corniches-arche.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/boiseries-corniches-arche-480.webp" srcset="/images/fontainebleau/boiseries-corniches-arche-480.webp 480w, /images/fontainebleau/boiseries-corniches-arche.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Boiseries, corniches et arche en cours de finition dans une pièce" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/boiseries-corniches-arche.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/boiseries-corniches-arche.webp"><img src="/images/fontainebleau/boiseries-corniches-arche-480.webp" srcset="/images/fontainebleau/boiseries-corniches-arche-480.webp 480w, /images/fontainebleau/boiseries-corniches-arche.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Boiseries, corniches et arche en cours de finition dans une pièce" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Boiseries, corniches et arche</strong><span class="text-base text-slate-600">Soubassements moulurés, corniches et arche cintrée : les finitions sont préparées avant la peinture finale.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/couloir-arche-en-finition.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/couloir-arche-en-finition-480.webp" srcset="/images/fontainebleau/couloir-arche-en-finition-480.webp 360w, /images/fontainebleau/couloir-arche-en-finition.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Couloir avec arche et soubassements en cours de finition" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/couloir-arche-en-finition.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/couloir-arche-en-finition.webp"><img src="/images/fontainebleau/couloir-arche-en-finition-480.webp" srcset="/images/fontainebleau/couloir-arche-en-finition-480.webp 360w, /images/fontainebleau/couloir-arche-en-finition.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Couloir avec arche et soubassements en cours de finition" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Couloir et arche en finition</strong><span class="text-base text-slate-600">Arche cintrée et soubassements en fond de couloir, enduits terminés et premières couches de peinture.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/baie-interieure-encadree.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/baie-interieure-encadree-480.webp" srcset="/images/fontainebleau/baie-interieure-encadree-480.webp 360w, /images/fontainebleau/baie-interieure-encadree.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Baie intérieure encadrée dans une cloison avec boiseries et corniche" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/baie-interieure-encadree.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/baie-interieure-encadree.webp"><img src="/images/fontainebleau/baie-interieure-encadree-480.webp" srcset="/images/fontainebleau/baie-interieure-encadree-480.webp 360w, /images/fontainebleau/baie-interieure-encadree.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Baie intérieure encadrée dans une cloison avec boiseries et corniche" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Baie intérieure encadrée</strong><span class="text-base text-slate-600">Ouverture encadrée dans une cloison, avec soubassements moulurés et corniche.</span></figcaption>
       </figure>
     </div>
@@ -187,53 +216,93 @@
     <h2 class="font-display text-2xl font-extrabold text-forest">Le résultat</h2>
     <p class="mt-2 max-w-3xl">Un appartement clair, redistribué et soigné, avec des finitions dans l'esprit de l'ancien.</p>
     <div class="mt-6 grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/salon-apres-travaux.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/salon-apres-travaux-480.webp" srcset="/images/fontainebleau/salon-apres-travaux-480.webp 369w, /images/fontainebleau/salon-apres-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Salon rénové avec boiseries, appliques lumineuses et sol imitation parquet" width="750" height="975" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/salon-apres-travaux.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/salon-apres-travaux.webp"><img src="/images/fontainebleau/salon-apres-travaux-480.webp" srcset="/images/fontainebleau/salon-apres-travaux-480.webp 369w, /images/fontainebleau/salon-apres-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Salon rénové avec boiseries, appliques lumineuses et sol imitation parquet" width="750" height="975" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Salon rénové</strong><span class="text-base text-slate-600">Boiseries moulurées, corniche, peinture claire et sol imitation parquet : une pièce de vie lumineuse.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/couloir-arche-apres-travaux.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/couloir-arche-apres-travaux-480.webp" srcset="/images/fontainebleau/couloir-arche-apres-travaux-480.webp 360w, /images/fontainebleau/couloir-arche-apres-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Couloir rénové avec arche, soubassements peints et plafonniers" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/couloir-arche-apres-travaux.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/couloir-arche-apres-travaux.webp"><img src="/images/fontainebleau/couloir-arche-apres-travaux-480.webp" srcset="/images/fontainebleau/couloir-arche-apres-travaux-480.webp 360w, /images/fontainebleau/couloir-arche-apres-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Couloir rénové avec arche, soubassements peints et plafonniers" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Couloir rénové et arche</strong><span class="text-base text-slate-600">Arche, corniches, soubassements peints et plafonniers : le couloir une fois terminé.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/entree-miroir-verriere.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/entree-miroir-verriere-480.webp" srcset="/images/fontainebleau/entree-miroir-verriere-480.webp 360w, /images/fontainebleau/entree-miroir-verriere.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Entrée rénovée avec miroir rond, arche et verrière d&#x27;atelier noire" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/entree-miroir-verriere.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/entree-miroir-verriere.webp"><img src="/images/fontainebleau/entree-miroir-verriere-480.webp" srcset="/images/fontainebleau/entree-miroir-verriere-480.webp 360w, /images/fontainebleau/entree-miroir-verriere.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Entrée rénovée avec miroir rond, arche et verrière d&#x27;atelier noire" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Entrée avec verrière d&#x27;atelier</strong><span class="text-base text-slate-600">Peinture, boiseries et verrière d&#x27;atelier noire qui ouvre la vue sur la cuisine.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/chambre-apres-travaux.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/chambre-apres-travaux-480.webp" srcset="/images/fontainebleau/chambre-apres-travaux-480.webp 360w, /images/fontainebleau/chambre-apres-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Chambre rénovée avec rideau, coin bureau et fenêtre" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/chambre-apres-travaux.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/chambre-apres-travaux.webp"><img src="/images/fontainebleau/chambre-apres-travaux-480.webp" srcset="/images/fontainebleau/chambre-apres-travaux-480.webp 360w, /images/fontainebleau/chambre-apres-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Chambre rénovée avec rideau, coin bureau et fenêtre" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Chambre rénovée</strong><span class="text-base text-slate-600">Chambre claire au sol imitation chêne, peinture douce et petit coin bureau.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/cuisine-apres-travaux.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/cuisine-apres-travaux-480.webp" srcset="/images/fontainebleau/cuisine-apres-travaux-480.webp 480w, /images/fontainebleau/cuisine-apres-travaux.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Cuisine rénovée avec façades blanches et crédence en carrelage bleu foncé" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/cuisine-apres-travaux.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/cuisine-apres-travaux.webp"><img src="/images/fontainebleau/cuisine-apres-travaux-480.webp" srcset="/images/fontainebleau/cuisine-apres-travaux-480.webp 480w, /images/fontainebleau/cuisine-apres-travaux.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Cuisine rénovée avec façades blanches et crédence en carrelage bleu foncé" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Cuisine rénovée</strong><span class="text-base text-slate-600">Cuisine aux façades blanches, plan de travail en bois, crédence en carrelage bleu foncé et coin repas.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/verriere-couloir.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/verriere-couloir-480.webp" srcset="/images/fontainebleau/verriere-couloir-480.webp 360w, /images/fontainebleau/verriere-couloir.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Grande verrière d&#x27;atelier à vitrage dépoli au-dessus des boiseries d&#x27;un couloir" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/verriere-couloir.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/verriere-couloir.webp"><img src="/images/fontainebleau/verriere-couloir-480.webp" srcset="/images/fontainebleau/verriere-couloir-480.webp 360w, /images/fontainebleau/verriere-couloir.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Grande verrière d&#x27;atelier à vitrage dépoli au-dessus des boiseries d&#x27;un couloir" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Verrière dans le couloir</strong><span class="text-base text-slate-600">Grande verrière à vitrage dépoli sur boiseries : elle laisse passer la lumière tout en préservant l&#x27;intimité.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/sejour-appliques-arche.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/sejour-appliques-arche-480.webp" srcset="/images/fontainebleau/sejour-appliques-arche-480.webp 480w, /images/fontainebleau/sejour-appliques-arche.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Séjour rénové avec appliques lumineuses, soubassements moulurés et arche vers le couloir" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/sejour-appliques-arche.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/sejour-appliques-arche.webp"><img src="/images/fontainebleau/sejour-appliques-arche-480.webp" srcset="/images/fontainebleau/sejour-appliques-arche-480.webp 480w, /images/fontainebleau/sejour-appliques-arche.webp 1000w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Séjour rénové avec appliques lumineuses, soubassements moulurés et arche vers le couloir" width="1000" height="750" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Séjour, appliques et arche</strong><span class="text-base text-slate-600">Soubassements moulurés, appliques en demi-sphère et arche qui ouvre sur le couloir.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/chambre-papier-peint-panoramique.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/chambre-papier-peint-panoramique-480.webp" srcset="/images/fontainebleau/chambre-papier-peint-panoramique-480.webp 360w, /images/fontainebleau/chambre-papier-peint-panoramique.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Chambre rénovée avec papier peint panoramique de paysage, tête de lit verte et sol imitation parquet" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/chambre-papier-peint-panoramique.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/chambre-papier-peint-panoramique.webp"><img src="/images/fontainebleau/chambre-papier-peint-panoramique-480.webp" srcset="/images/fontainebleau/chambre-papier-peint-panoramique-480.webp 360w, /images/fontainebleau/chambre-papier-peint-panoramique.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Chambre rénovée avec papier peint panoramique de paysage, tête de lit verte et sol imitation parquet" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Chambre avec papier peint panoramique</strong><span class="text-base text-slate-600">Papier peint panoramique de paysage, soubassements, rideaux et sol imitation parquet : une chambre douce et lumineuse.</span></figcaption>
       </figure>
-      <figure class="bg-white shadow-sm">
-        <a href="/images/fontainebleau/salle-d-eau-apres-travaux.webp" target="_blank" rel="noopener"><img src="/images/fontainebleau/salle-d-eau-apres-travaux-480.webp" srcset="/images/fontainebleau/salle-d-eau-apres-travaux-480.webp 360w, /images/fontainebleau/salle-d-eau-apres-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Salle d&#x27;eau rénovée avec lavabo sur colonne, WC et douche à l&#x27;italienne en carrelage effet pierre" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
+      <figure class="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm transition hover:shadow-md">
+        <a href="/images/fontainebleau/salle-d-eau-apres-travaux.webp" class="g-item block overflow-hidden" data-full="/images/fontainebleau/salle-d-eau-apres-travaux.webp"><img src="/images/fontainebleau/salle-d-eau-apres-travaux-480.webp" srcset="/images/fontainebleau/salle-d-eau-apres-travaux-480.webp 360w, /images/fontainebleau/salle-d-eau-apres-travaux.webp 750w" sizes="(min-width:1024px) 380px, (min-width:640px) 45vw, 92vw" alt="Salle d&#x27;eau rénovée avec lavabo sur colonne, WC et douche à l&#x27;italienne en carrelage effet pierre" width="750" height="1000" loading="lazy" decoding="async" class="h-auto w-full"></a>
         <figcaption class="p-4"><strong class="block font-display text-forest">Salle d&#x27;eau rénovée</strong><span class="text-base text-slate-600">Carrelage grand format effet pierre, douche à l&#x27;italienne avec paroi de verre, lavabo sur colonne et WC de style rétro.</span></figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="mt-16 bg-forest p-8 text-white">
-    <h2 class="font-display text-2xl font-extrabold">Un projet de rénovation à Fontainebleau ou aux alentours ?</h2>
-    <p class="mt-2 max-w-2xl text-white/90">RENOV'IT, basée à Montargis, intervient à Fontainebleau, dans le sud de l'Île-de-France et dans le Loiret. Un seul interlocuteur, du devis à la réception.</p>
-    <a href="/#devis" class="mt-5 inline-block rounded bg-emerald px-6 py-3 font-semibold text-white hover:bg-[#245a43]">Demander un devis gratuit</a>
+  <section class="hero-bg mt-16 rounded-2xl p-8 text-white shadow-lg sm:p-10">
+    <h2 class="font-display text-2xl font-extrabold sm:text-3xl">Un projet de rénovation complète ?</h2>
+    <p class="mt-2 max-w-2xl text-white/90">RENOV'IT, basée à Montargis, intervient dans tout le Loiret (Montargis, Amilly, Orléans) et le sud de l'Île-de-France (Fontainebleau, Nemours). Un seul interlocuteur, du devis à la réception.</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a href="/renovation-montargis.html#devis-renovation" class="rounded-xl bg-emerald px-6 py-3 font-bold text-white shadow-sm transition hover:bg-[#245a43]">Demander un devis gratuit &rarr;</a>
+      <a href="/renovation-montargis.html#chantiers-renovation" class="rounded-xl border border-white/40 bg-white/10 px-5 py-3 font-bold text-white transition hover:bg-white hover:text-forest">&larr; Retour aux rénovations complètes</a>
+    </div>
   </section>
 </main>
-<footer class="bg-ink py-8 text-center text-sm text-slate-300">
-  RENOV'IT SARL – 16 Rue Henriet Rouard, 45200 Montargis – <a class="underline" href="tel:+33780513392">07 80 51 33 92</a> – <a class="underline" href="/mentions-legales.html">Mentions légales</a>
+<div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <button id="lb-close" class="absolute right-4 top-4 rounded-lg bg-white px-4 py-2 text-sm font-bold text-ink shadow" aria-label="Fermer">Fermer &times;</button>
+  <button id="lb-prev" class="absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-white/90 px-3.5 py-2 text-xl font-bold text-ink shadow hover:bg-white" aria-label="Photo précédente">&lsaquo;</button>
+  <button id="lb-next" class="absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-white/90 px-3.5 py-2 text-xl font-bold text-ink shadow hover:bg-white" aria-label="Photo suivante">&rsaquo;</button>
+  <figure class="max-h-full max-w-4xl"><img id="lb-img" src="" alt="" class="max-h-[78vh] w-auto rounded-lg shadow-2xl"><figcaption id="lb-cap" class="mt-3 text-center text-sm text-white/90 sm:text-base"></figcaption></figure>
+</div>
+<footer class="bg-ink py-12 text-slate-300">
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 md:grid-cols-3">
+    <div>
+      <div class="flex items-center gap-3">
+        <span class="flex h-11 w-11 items-center justify-center rounded-full bg-white p-1">
+          <img src="/images/logo-embleme.webp" alt="Logo RENOV'IT" width="44" height="44" class="h-full w-full object-contain">
+        </span>
+        <p class="font-display text-2xl font-extrabold text-white">RENOV'IT</p>
+      </div>
+      <p class="mt-3 text-sm text-slate-400">Artisan en rénovation tout corps d'état, plâtrerie-isolation et carrelage grand format dans le Loiret (45) et le sud de l'Île-de-France.</p>
+    </div>
+    <address class="text-sm not-italic leading-relaxed">
+      <strong class="text-white">RENOV'IT SARL</strong><br>
+      16 Rue Henriet Rouard, 45200 Montargis<br>
+      Tél : <a class="text-sage underline hover:text-white" href="tel:+33780513392">07 80 51 33 92</a><br>
+      E-mail : <a class="text-sage underline hover:text-white" href="mailto:koos45120@gmail.com">koos45120@gmail.com</a><br>
+      SIRET : 991 002 577 00013
+    </address>
+    <ul class="space-y-1.5 text-sm">
+      <li><a class="hover:text-white hover:underline" href="/">Accueil RENOV'IT</a></li>
+      <li><a class="text-sage hover:text-white hover:underline" href="/carrelage-montargis.html">Carreleur à Montargis</a></li>
+      <li><a class="text-sage hover:text-white hover:underline" href="/plaquiste-montargis.html">Plaquiste &amp; Isolation à Montargis</a></li>
+      <li><a class="text-sage hover:text-white hover:underline" href="/renovation-montargis.html">Rénovation complète à Montargis</a></li>
+      <li><a class="hover:text-white hover:underline" href="/renovation-montargis.html#chantiers-renovation">Rénovations complètes (Avant / Après)</a></li>
+      <li><a class="hover:text-white hover:underline" href="/mentions-legales.html">Mentions légales</a></li>
+    </ul>
+  </div>
+  <p class="mt-8 border-t border-white/10 pt-6 text-center text-xs text-slate-400">&copy; 2026 RENOV'IT SARL – Tous droits réservés</p>
 </footer>
+<div class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-2xl sm:hidden">
+  <a href="tel:+33780513392" class="flex items-center justify-center rounded-lg py-2.5 text-sm font-bold text-forest">Appeler</a>
+  <a href="/renovation-montargis.html#devis-renovation" class="flex items-center justify-center rounded-lg bg-emerald py-2.5 text-sm font-bold text-white">Devis gratuit</a>
+</div>
+<script src="/script.js" defer></script>
 </body>
 </html>
