@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://willowy-liger-823be6.netlify.app/sitemap.xml
