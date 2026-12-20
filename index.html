@@ -20,25 +20,12 @@
 <meta name="twitter:image" content="https://willowy-liger-823be6.netlify.app/images/chantiers/chantier-1.jpg">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#1B4332">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config={theme:{extend:{colors:{forest:'#1B4332',emerald:'#2D6A4F',sage:'#D8F3DC',snow:'#F8FAFC',ink:'#0F172A'},fontFamily:{display:['"Bricolage Grotesque"','sans-serif'],body:['"Source Sans 3"','sans-serif']}}}};
-</script>
-<style>
-html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-:focus-visible{outline:3px solid #2D6A4F;outline-offset:2px}
-.step-panel{display:none}.step-panel.active{display:block}
-.chip input:checked+span{background:#1B4332;color:#fff;border-color:#1B4332;box-shadow:0 4px 12px rgba(27,67,50,.18)}
-.chip input:focus-visible+span{outline:3px solid #2D6A4F;outline-offset:2px}
-.field-error{color:#b91c1c;font-size:.875rem;margin-top:.25rem}
-.hero-bg{background:radial-gradient(circle at 85% 20%,rgba(45,106,79,.45),transparent 45%),linear-gradient(135deg,#133124 0%,#1B4332 55%,#214e3a 100%)}
-details summary::-webkit-details-marker{display:none}
-details[open] .faq-icon{transform:rotate(45deg)}
-</style>
+<link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -204,7 +191,7 @@ details[open] .faq-icon{transform:rotate(45deg)}
 
 <header class="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-forest/95 text-white shadow-md backdrop-blur">
   <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-2.5" aria-label="Navigation principale">
-    <a href="#top" class="flex items-center gap-3">
+    <a href="/" class="flex items-center gap-3">
       <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white p-0.5 shadow-sm">
         <img src="/images/logo-embleme.webp" alt="Logo RENOV'IT" width="44" height="44" class="h-full w-full object-contain">
       </span>
@@ -213,12 +200,11 @@ details[open] .faq-icon{transform:rotate(45deg)}
         <span class="hidden text-xs font-semibold tracking-wider text-sage/90 uppercase sm:block">Rénovation • Plaquiste • Carrelage</span>
       </span>
     </a>
-    <ul class="hidden items-center gap-5 text-sm font-semibold lg:flex">
-      <li><a class="transition hover:text-sage" href="/carrelage-montargis.html">Carrelage</a></li>
-      <li><a class="transition hover:text-sage" href="/plaquiste-montargis.html">Plaquiste</a></li>
-      <li><a class="transition hover:text-sage" href="/renovation-montargis.html">Rénovation</a></li>
-      <li><a class="transition hover:text-sage" href="#realisations">Réalisations</a></li>
-      <li><a class="transition hover:text-sage" href="#zones">Zones</a></li>
+    <ul class="hidden items-center gap-6 text-sm font-semibold lg:flex">
+      <li><a class="text-sage underline underline-offset-4 transition" href="/">Accueil</a></li>
+      <li><a class="text-white/90 hover:text-sage transition" href="/carrelage-montargis.html">Carrelage</a></li>
+      <li><a class="text-white/90 hover:text-sage transition" href="/plaquiste-montargis.html">Plaquiste</a></li>
+      <li><a class="text-white/90 hover:text-sage transition" href="/renovation-montargis.html">Rénovation</a></li>
     </ul>
     <div class="flex items-center gap-2.5">
       <a href="tel:+33780513392" class="hidden items-center gap-1.5 text-sm font-semibold text-sage transition hover:text-white sm:inline-flex">
@@ -231,14 +217,12 @@ details[open] .faq-icon{transform:rotate(45deg)}
   </nav>
   <div id="mobile-menu" class="hidden border-t border-white/15 bg-forest lg:hidden">
     <ul class="mx-auto max-w-6xl space-y-1 px-4 py-3 text-base">
-      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="#prestations">Prestations</a></li>
-      <li><a class="block rounded px-2 py-2 font-semibold text-sage hover:bg-white/10" href="/carrelage-montargis.html">Carreleur à Montargis</a></li>
-      <li><a class="block rounded px-2 py-2 font-semibold text-sage hover:bg-white/10" href="/plaquiste-montargis.html">Plaquiste &amp; Isolation à Montargis</a></li>
-      <li><a class="block rounded px-2 py-2 font-semibold text-sage hover:bg-white/10" href="/renovation-montargis.html">Rénovation complète à Montargis</a></li>
-      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="#realisations">Réalisations</a></li>
-      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="#zones">Zones d'intervention</a></li>
-      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="#faq">Questions fréquentes</a></li>
+      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="/">Accueil</a></li>
+      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="/carrelage-montargis.html">Carreleur à Montargis</a></li>
+      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="/plaquiste-montargis.html">Plaquiste &amp; Isolation à Montargis</a></li>
+      <li><a class="block rounded px-2 py-2 hover:bg-white/10" href="/renovation-montargis.html">Rénovation complète à Montargis</a></li>
       <li><a class="block rounded px-2 py-2 font-semibold text-sage hover:bg-white/10" href="tel:+33780513392">Appeler le 07 80 51 33 92</a></li>
+      <li><a class="block rounded px-2 py-2 font-semibold text-sage hover:bg-white/10" href="https://wa.me/33780513392?text=Bonjour%20J%C3%A9r%C3%A9my%2C%20je%20souhaite%20un%20devis%20pour%20des%20travaux%20de%20r%C3%A9novation." target="_blank" rel="noopener noreferrer">Envoyer des photos sur WhatsApp</a></li>
     </ul>
   </div>
 </header>
@@ -257,12 +241,16 @@ details[open] .faq-icon{transform:rotate(45deg)}
       <p class="mt-5 max-w-2xl text-lg text-white/90 sm:text-xl">
         Carrelage grand format posé au millimètre, salles de bain clé en main, plâtrerie et isolation, ouverture de murs porteurs (IPN) et rénovation complète. <strong>Un seul artisan, un seul interlocuteur</strong> du devis à la réception.
       </p>
-      <div class="mt-8 flex flex-wrap gap-3.5">
+      <div class="mt-8 flex flex-wrap gap-3">
         <a href="#devis" class="inline-flex items-center gap-2 rounded-xl bg-emerald px-6 py-3.5 font-bold text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-[#245a43]">
           Demander un devis gratuit
           <span aria-hidden="true">&rarr;</span>
         </a>
-        <a href="tel:+33780513392" class="inline-flex items-center gap-2 rounded-xl border border-white/40 bg-white/5 px-6 py-3.5 font-bold text-white transition hover:bg-white hover:text-forest">
+        <a href="https://wa.me/33780513392?text=Bonjour%20J%C3%A9r%C3%A9my%2C%20je%20souhaite%20un%20devis%20pour%20des%20travaux%20de%20r%C3%A9novation." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl bg-[#128C7E] px-5 py-3.5 font-bold text-white shadow-lg shadow-black/20 transition hover:-translate-y-0.5 hover:bg-[#0e7266]">
+          <svg class="h-4 w-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.16.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/></svg>
+          WhatsApp (photos)
+        </a>
+        <a href="tel:+33780513392" class="inline-flex items-center gap-2 rounded-xl border border-white/40 bg-white/5 px-5 py-3.5 font-bold text-white transition hover:bg-white hover:text-forest">
           07 80 51 33 92
         </a>
       </div>
@@ -762,41 +750,41 @@ details[open] .faq-icon{transform:rotate(45deg)}
 </section>
 </main>
 
-<footer class="bg-ink py-14 text-slate-300">
-  <div class="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-3">
+<footer class="bg-ink py-12 text-slate-300">
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 md:grid-cols-3">
     <div>
       <div class="flex items-center gap-3">
-        <span class="flex h-12 w-12 items-center justify-center rounded-full bg-white p-1">
-          <img src="/images/logo-embleme.webp" alt="Logo RENOV'IT" width="48" height="48" class="h-full w-full object-contain">
+        <span class="flex h-11 w-11 items-center justify-center rounded-full bg-white p-1">
+          <img src="/images/logo-embleme.webp" alt="Logo RENOV'IT" width="44" height="44" class="h-full w-full object-contain">
         </span>
         <p class="font-display text-2xl font-extrabold text-white">RENOV'IT</p>
       </div>
-      <p class="mt-3 text-sm leading-relaxed text-slate-400">Entreprise générale de rénovation tout corps d'état et pose de carrelage grand format dans le Loiret et le sud de l'Île-de-France.</p>
+      <p class="mt-3 text-sm text-slate-400">Artisan en rénovation tout corps d'état, plâtrerie-isolation et carrelage grand format dans le Loiret (45) et le sud de l'Île-de-France.</p>
     </div>
     <address class="text-sm not-italic leading-relaxed">
       <strong class="text-white">RENOV'IT SARL</strong><br>
       16 Rue Henriet Rouard, 45200 Montargis<br>
       Tél : <a class="text-sage underline hover:text-white" href="tel:+33780513392">07 80 51 33 92</a><br>
+      WhatsApp : <a class="text-sage underline hover:text-white" href="https://wa.me/33780513392?text=Bonjour%20J%C3%A9r%C3%A9my%2C%20je%20souhaite%20un%20devis%20pour%20des%20travaux%20de%20r%C3%A9novation." target="_blank" rel="noopener noreferrer">Envoyer des photos</a><br>
       E-mail : <a class="text-sage underline hover:text-white" href="mailto:koos45120@gmail.com">koos45120@gmail.com</a><br>
       SIRET : 991 002 577 00013
     </address>
-    <ul class="space-y-2 text-sm">
-      <li><a class="hover:text-white hover:underline" href="#prestations">Prestations de rénovation</a></li>
-      <li><a class="font-semibold text-sage hover:text-white hover:underline" href="/carrelage-montargis.html">Carreleur à Montargis</a></li>
-      <li><a class="font-semibold text-sage hover:text-white hover:underline" href="/plaquiste-montargis.html">Plaquiste &amp; Isolation à Montargis</a></li>
-      <li><a class="font-semibold text-sage hover:text-white hover:underline" href="/renovation-montargis.html">Rénovation complète à Montargis</a></li>
+    <ul class="space-y-1.5 text-sm">
+      <li><a class="hover:text-white hover:underline" href="/">Accueil RENOV'IT</a></li>
+      <li><a class="text-sage hover:text-white hover:underline" href="/carrelage-montargis.html">Carreleur à Montargis</a></li>
+      <li><a class="text-sage hover:text-white hover:underline" href="/plaquiste-montargis.html">Plaquiste &amp; Isolation à Montargis</a></li>
+      <li><a class="text-sage hover:text-white hover:underline" href="/renovation-montargis.html">Rénovation complète à Montargis</a></li>
       <li><a class="hover:text-white hover:underline" href="/renovation-montargis.html#chantiers-renovation">Rénovations complètes (Avant / Après)</a></li>
-      <li><a class="hover:text-white hover:underline" href="#zones">Zones d'intervention</a></li>
       <li><a class="hover:text-white hover:underline" href="/mentions-legales.html">Mentions légales</a></li>
     </ul>
   </div>
-  <p class="mt-10 border-t border-white/10 pt-6 text-center text-xs text-slate-400">&copy; 2026 RENOV'IT SARL – Tous droits réservés</p>
+  <p class="mt-8 border-t border-white/10 pt-6 text-center text-xs text-slate-400">&copy; 2026 RENOV'IT SARL – Tous droits réservés</p>
 </footer>
 
-<!-- Barre d'action rapide sur mobile -->
-<div class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-2xl sm:hidden">
-  <a href="tel:+33780513392" class="flex items-center justify-center gap-1.5 rounded-lg py-2.5 text-sm font-bold text-forest">Appeler</a>
-  <a href="#devis" class="flex items-center justify-center rounded-lg bg-emerald py-2.5 text-sm font-bold text-white">Devis gratuit</a>
+<div class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 gap-1.5 border-t border-slate-200 bg-white p-2 shadow-2xl sm:hidden">
+  <a href="tel:+33780513392" class="flex items-center justify-center rounded-lg border border-slate-200 py-2 text-xs font-bold text-forest">Appeler</a>
+  <a href="https://wa.me/33780513392?text=Bonjour%20J%C3%A9r%C3%A9my%2C%20je%20souhaite%20un%20devis%20pour%20des%20travaux%20de%20r%C3%A9novation." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1 rounded-lg bg-[#128C7E] py-2 text-xs font-bold text-white"><svg class="h-4 w-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.16.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/></svg> WhatsApp</a>
+  <a href="#devis" class="flex items-center justify-center rounded-lg bg-emerald py-2 text-xs font-bold text-white">Devis gratuit</a>
 </div>
 
 <script src="/script.js" defer></script>
