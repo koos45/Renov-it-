@@ -1,4 +1,4 @@
-/* RENOV'IT - Feuille de style statique optimisee (zero JS bloquant) */
+/* RENOV'IT (renovit-45.fr) - Feuille de style statique optimisee */
 *,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#E2E8F0}
 html{line-height:1.5;-webkit-text-size-adjust:100%;font-family:"Source Sans 3",system-ui,-apple-system,sans-serif;scroll-behavior:smooth;scroll-padding-top:5.5rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -17,7 +17,6 @@ table{border-collapse:collapse;border-color:inherit;text-indent:0}
 details summary::-webkit-details-marker{display:none}
 details[open] .faq-icon{transform:rotate(45deg)}
 
-/* Composants specifiques */
 .hero-bg{background:radial-gradient(circle at 85% 20%,rgba(45,106,79,.45),transparent 45%),linear-gradient(135deg,#133124 0%,#1B4332 55%,#214e3a 100%)}
 .step-panel{display:none}
 .step-panel.active{display:block}
@@ -25,14 +24,12 @@ details[open] .faq-icon{transform:rotate(45deg)}
 .chip input:focus-visible+span{outline:3px solid #2D6A4F;outline-offset:2px}
 .field-error{color:#b91c1c;font-size:.875rem;margin-top:.25rem}
 
-/* Comparateur Avant / Apres */
 .ba-wrap{position:relative;touch-action:pan-y}
 .ba-before-layer{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
 .ba-handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.45);transform:translateX(-50%);pointer-events:none}
 .ba-knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:2.5rem;height:2.5rem;border-radius:9999px;background:#1B4332;color:#fff;border:2px solid #fff;font-weight:700;font-size:.9rem;box-shadow:0 4px 12px rgba(0,0,0,.35)}
 .ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
 
-/* Utilitaires */
 .-translate-y-1\/2{transform:translateY(-50%)}
 .absolute{position:absolute}
 .antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
