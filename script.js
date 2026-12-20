@@ -219,4 +219,36 @@
       }).then(function () { qSubmit.disabled = false; });
     });
   });
+/* Comparateur interactif Avant / Après */
+  var baRange = document.getElementById('ba-range');
+  var baBeforeLayer = document.getElementById('ba-before-layer');
+  var baHandle = document.getElementById('ba-handle');
+  if (baRange && baBeforeLayer && baHandle) {
+    function updateBa(val) {
+      var pct = Math.max(0, Math.min(100, Number(val)));
+      baBeforeLayer.style.clipPath = 'inset(0 ' + (100 - pct) + '% 0 0)';
+      baHandle.style.left = pct + '%';
+    }
+    baRange.addEventListener('input', function () { updateBa(baRange.value); });
+    updateBa(baRange.value);
+
+    var baBeforeImg = document.getElementById('ba-before-img');
+    var baAfterImg = document.getElementById('ba-after-img');
+    var switches = document.querySelectorAll('.ba-switch');
+    switches.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        switches.forEach(function (b) {
+          var active = b === btn;
+          b.classList.toggle('bg-forest', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('bg-white', !active);
+          b.classList.toggle('text-forest', !active);
+        });
+        if (baBeforeImg) baBeforeImg.src = btn.getAttribute('data-before');
+        if (baAfterImg) baAfterImg.src = btn.getAttribute('data-after');
+        baRange.value = '50';
+        updateBa(50);
+      });
+    });
+  }
 })();
